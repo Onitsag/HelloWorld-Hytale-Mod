@@ -1,0 +1,6 @@
+{
+  "Group": "com.onitsag.hytale",
+  "Name": "HelloWorld",
+  "Version": "1.0.0",
+  "Main": "com.onitsag.hytale.HelloWorld"
+}
